@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sufia and Talmeez//Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:wedding-20270326-sufia-talmeez@invitation
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Sufia and Talmeez's Wedding
+DESCRIPTION:Evening.
+LOCATION:Myrah Banquet\, Prasad Square\, Acharya Jagadish Chandra Bose Rd
+  (6th Floor)\, Entally\, Kolkata
+END:VEVENT
+END:VCALENDAR
