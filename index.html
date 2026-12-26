@@ -60,6 +60,17 @@ body{background:radial-gradient(130% 90% at 50% 10%,#f3ead8 0%,#e7dcc8 55%,#d8c9
 .event-actions a:hover{background:rgba(191,159,100,.2)}
 .event-actions a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .reception-title{font-family:var(--script);font-size:clamp(27px,8cqw,36px);line-height:1.2;color:var(--ink);margin:12px 0 0}
+.palette-panel{width:92%;max-width:280px;display:flex;flex-direction:column;align-items:center;
+  padding:24px 14px;background:rgba(248,241,229,.86);border:1px solid rgba(191,159,100,.5);
+  border-radius:24px;box-shadow:0 8px 24px rgba(90,70,40,.1)}
+.palette-label{font-size:clamp(12px,3.8cqw,15px);font-weight:600;letter-spacing:.2em;color:#694f55}
+.palette-title{font-family:var(--script);font-size:clamp(30px,9.5cqw,41px);line-height:1.2;color:#694f55;margin:0}
+.palette-tagline{font-style:italic;font-size:clamp(14px,4cqw,17px);color:#765d60;line-height:1.3;margin:10px 0 12px}
+.palette-panel .orn{margin:8px 0}
+.palette-swatch{width:100%;max-width:240px;height:clamp(38px,12cqw,52px);border-radius:999px;
+  background:linear-gradient(90deg,#bfa7c5 0%,#dbc3da 22%,#efc6ce 39%,#f3d6c7 55%,#cad7c6 76%,#abc5df 100%);
+  border:1px solid rgba(120,105,78,.2);box-shadow:0 5px 15px rgba(90,70,40,.1);margin:6px 0 0}
+.palette-note{max-width:220px;font-style:italic;font-weight:500;font-size:clamp(15px,4.2cqw,17px);line-height:1.4;color:#514538;margin:20px 0 0}
 .cel{font-family:var(--script);font-size:clamp(32px,9.5vw,42px);line-height:1.2;color:var(--ink);margin:0 4px}
 .orn{width:120px;height:22px;margin:16px 0}
 .confirm{font-style:italic;font-size:clamp(16px,4.6vw,19px);color:var(--ink-soft);margin:6px 0 0}
@@ -161,7 +172,19 @@ body{background:radial-gradient(130% 90% at 50% 10%,#f3ead8 0%,#e7dcc8 55%,#d8c9
         <a href="https://www.google.com/maps/search/?api=1&amp;query=Myrah%20Banquet%2C%20Prasad%20Square%2C%20Acharya%20Jagadish%20Chandra%20Bose%20Rd%2C%206th%20Floor%2C%20Entally%2C%20Kolkata" target="_blank" rel="noopener noreferrer">View venue</a>
       </div>
     </section>
-    <!-- Page 3: Reception -->
+    <!-- Page 3: Wedding colour guide -->
+    <section class="page" id="p-palette">
+      <div class="palette-panel">
+        <p class="palette-title">Our Wedding</p>
+        <svg class="orn" viewBox="0 0 120 22" aria-hidden="true"><g fill="none" stroke="#bf9f64" stroke-width="1.2" stroke-linecap="round">
+          <path d="M6 11 H44 M76 11 H114"/><path d="M60 11 C47 -2 44 6 52 10 C55 12 58 12 60 11 C73 -2 76 6 68 10 C65 12 62 12 60 11 M60 11 L53 19 M60 11 L67 19"/></g></svg>
+        <p class="label palette-label">Colour palette</p>
+        <p class="palette-tagline">Soft hues. Timeless love. &hearts;</p>
+        <div class="palette-swatch" role="img" aria-label="Pastel shades of lavender, blush, peach, sage and powder blue"></div>
+        <p class="palette-note">Feel free to choose any pastel shade that makes you shine.</p>
+      </div>
+    </section>
+    <!-- Page 4: Reception -->
     <section class="page" id="p-reception">
       <p class="label">Reception</p>
       <p class="reception-title">Join us to celebrate</p>
@@ -176,14 +199,14 @@ body{background:radial-gradient(130% 90% at 50% 10%,#f3ead8 0%,#e7dcc8 55%,#d8c9
         <a href="https://www.google.com/maps/search/?api=1&amp;query=Silver%20Spoon%2C%20Akashdeep%20Enclave%2C%20Roorkee" target="_blank" rel="noopener noreferrer">View venue</a>
       </div>
     </section>
-    <!-- Page 4: Celebrate -->
+    <!-- Page 5: Celebrate -->
     <section class="page" id="p-celebrate">
       <p class="cel">We would love<br>to celebrate with you</p>
       <svg class="orn" viewBox="0 0 120 22"><g fill="none" stroke="#bf9f64" stroke-width="1.2" stroke-linecap="round">
         <path d="M18 11 H52"/><path d="M102 11 H68"/><path d="M60 5 l4 6 l-4 6 l-4 -6Z" fill="#bf9f64" stroke="none"/></g></svg>
       <p class="confirm">Kindly confirm your presence.</p>
     </section>
-    <!-- Page 5: Countdown -->
+    <!-- Page 6: Countdown -->
     <section class="page" id="p-countdown">
       <p class="label">Counting down</p>
       <svg class="orn" viewBox="0 0 120 22"><g fill="none" stroke="#bf9f64" stroke-width="1.2" stroke-linecap="round">
@@ -203,7 +226,7 @@ body{background:radial-gradient(130% 90% at 50% 10%,#f3ead8 0%,#e7dcc8 55%,#d8c9
       <span>Back</span>
     </button>
     <div class="page-dots" id="page-dots" aria-hidden="true">
-      <span class="page-dot active"></span><span class="page-dot"></span><span class="page-dot"></span><span class="page-dot"></span><span class="page-dot"></span>
+      <span class="page-dot active"></span><span class="page-dot"></span><span class="page-dot"></span><span class="page-dot"></span><span class="page-dot"></span><span class="page-dot"></span>
     </div>
     <button class="page-nav-next" id="page-next" type="button" aria-label="Next page">
       <span>Next</span>
